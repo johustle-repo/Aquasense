@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "262598904519",
+    "firebase_url": "https://iot-water-filtration-db-78baa-default-rtdb.firebaseio.com",
+    "project_id": "iot-water-filtration-db-78baa",
+    "storage_bucket": "iot-water-filtration-db-78baa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:262598904519:android:35930f45d6f184e6060ce2",
+        "android_client_info": {
+          "package_name": "com.example.iot_water_filtration"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCgJwHqpBZs1rOXZAy5DTnA8nuNzdsBzXU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
